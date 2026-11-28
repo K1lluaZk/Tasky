@@ -1,3 +1,7 @@
+# Tasky
+
+Organizador personal desarrollado con Flutter. El código incluye módulos de tareas, categorías y eventos, con persistencia local en SQLite mediante Drift y estado gestionado con Riverpod.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart">
@@ -9,10 +13,6 @@
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma">
 </p>
-
-# Tasky
-
-Organizador personal desarrollado con Flutter. El código incluye módulos de tareas, categorías y eventos, con persistencia local en SQLite mediante Drift y estado gestionado con Riverpod.
 
 ## Inicio rápido
 
@@ -142,3 +142,16 @@ La base `tasky_app.sqlite` se guarda en el directorio de documentos de la aplica
 ## Estado actual
 
 El router registra la lista de tareas como ruta inicial. Las capas de dominio y datos incluyen tareas, categorías y eventos; la navegación y las pantallas disponibles pueden ser más limitadas que esos módulos internos.
+
+# Imagenes
+
+### Icon
+<img width="842" height="701" alt="image" src="https://github.com/user-attachments/assets/e8430fd8-3d06-4fab-aef0-bd9391a5bcbc" />
+
+### Layouts
+
+<img width="837" height="1600" alt="image" src="https://github.com/user-attachments/assets/6ac35367-129c-4ba8-af0a-aee90eb81b66" />
+<img width="824" height="1600" alt="image" src="https://github.com/user-attachments/assets/4010d09f-8c87-4381-814b-deee3863697b" />
+<img width="808" height="1600" alt="image" src="https://github.com/user-attachments/assets/7ac725b9-0e70-4355-af7f-7104e237a1e4" />
+<img width="800" height="1600" alt="image" src="https://github.com/user-attachments/assets/5d2e45a6-4a3f-4e8a-b401-1120a96b626b" />
+
