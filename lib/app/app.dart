@@ -7,8 +7,8 @@ import '../screens/calendar_page.dart';
 import '../screens/tasks_page.dart';
 import '../screens/new_task_page.dart' as nueva_tarea;
 
-class AplicacionTasky extends StatelessWidget {
-  const AplicacionTasky({super.key});
+class MobileOrganizerApp extends StatelessWidget {
+  const MobileOrganizerApp({super.key});
 
   @override
   Widget build(BuildContext context) {
