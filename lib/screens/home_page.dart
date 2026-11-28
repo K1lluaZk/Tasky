@@ -123,7 +123,7 @@ class PaginaInicio extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Hola fulano ',
+                    '¡Hola! ',
                     style: TextStyle(
                       fontSize: 29,
                       fontWeight: FontWeight.bold,
