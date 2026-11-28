@@ -1,3 +1,15 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Drift-2E7D32?style=flat" alt="Drift">
+  <img src="https://img.shields.io/badge/Riverpod-7B1FA2?style=flat" alt="Riverpod">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/GoRouter-4285F4?style=flat" alt="GoRouter">
+  <img src="https://img.shields.io/badge/Material_3-6750A4?style=flat&logo=materialdesign&logoColor=white" alt="Material 3">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma">
+</p>
+
 # Tasky
 
 Organizador personal desarrollado con Flutter. El código incluye módulos de tareas, categorías y eventos, con persistencia local en SQLite mediante Drift y estado gestionado con Riverpod.
